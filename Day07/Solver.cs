@@ -121,8 +121,6 @@ public class Solver
                     // Pivot column depends on other columns
                     hasSingleSolution = false;
                 }
-
-                column++;
             }
 
             if (hasSingleSolution)
